@@ -5,21 +5,21 @@
 class Makecli < Formula
   desc "makecli — agentic development platform cli"
   homepage "https://github.com/qfeius/makecli"
-  version "0.5.28"
+  version "0.5.29"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/qfeius/makecli/releases/download/v0.5.28/makecli_0.5.28_darwin_amd64.tar.gz"
-      sha256 "4cf5e8bf7ed466a0c5ba5675d0ac752d0c1cb39f231be09b7f7424254fd9dbbd"
+      url "https://github.com/qfeius/makecli/releases/download/v0.5.29/makecli_0.5.29_darwin_amd64.tar.gz"
+      sha256 "44caf8665ef2b86eb03b628f140c24b4d0f27120c3911b60d02ddbd6ea34945e"
 
       define_method(:install) do
         bin.install "makecli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/qfeius/makecli/releases/download/v0.5.28/makecli_0.5.28_darwin_arm64.tar.gz"
-      sha256 "d17c83c3a8017930ad86416282d582e4c4af253739ed0ffd27fa90c3073aee98"
+      url "https://github.com/qfeius/makecli/releases/download/v0.5.29/makecli_0.5.29_darwin_arm64.tar.gz"
+      sha256 "20acab8d4703aaf88ee53ca2a3f36b489431d5a4f14090d483dab42a09a2d05f"
 
       define_method(:install) do
         bin.install "makecli"
@@ -29,15 +29,15 @@ class Makecli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qfeius/makecli/releases/download/v0.5.28/makecli_0.5.28_linux_amd64.tar.gz"
-      sha256 "79450a7486e576b8c8c4eeec23657bce13142f61064ed3f97464bd14ecb25673"
+      url "https://github.com/qfeius/makecli/releases/download/v0.5.29/makecli_0.5.29_linux_amd64.tar.gz"
+      sha256 "bbe3a959f66871472159f5cac47353d35882f1240d96a94d5d4bae3061a18e83"
       define_method(:install) do
         bin.install "makecli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qfeius/makecli/releases/download/v0.5.28/makecli_0.5.28_linux_arm64.tar.gz"
-      sha256 "8487ff8268a7819219e0ca7b2e3a0c8885025d35b1a226c515817efea5afd514"
+      url "https://github.com/qfeius/makecli/releases/download/v0.5.29/makecli_0.5.29_linux_arm64.tar.gz"
+      sha256 "be471c85310742280de6f79079f85797a42c8debc7fa18b2216edc04b1483ed4"
       define_method(:install) do
         bin.install "makecli"
       end
